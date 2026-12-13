@@ -9,7 +9,7 @@
   * [Documentation resources](documentation-resources.md)
   * [Digital Design Project Types](digital-design-project-types.md)
 * [Projects](projects.md)
-  * [Project 1: Group Design Project](project-1.md)
+  * [Project 1: Group Design Project](project-1/project-1.md)
     * [Weekly activity reports](project-1/weekly-activity-reports.md)
     * [Phase 1: Gather and organize](project-1/phase-1-gather-and-organize.md)
     * [Phase 2: Develop a design sprint](project-1/phase-2-develop-a-design-sprint.md)
