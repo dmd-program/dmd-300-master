@@ -1,6 +1,14 @@
 # Design process and methods
 
-There is a huge array of design thinking methods, design sprint frameworks, and other ideas about the design process available for you to draw from. It may seem overwhelming at first, but make note and gather only what seems useful for your own work. Spend some time looking through the following curated lists to get an idea of what's out there:
+There is a huge array of design thinking methods, design sprint frameworks, and other ideas about the design process available for you to draw from. It may seem overwhelming at first, but make note and gather only what seems useful for your own work. Spend some time looking through the following curated lists to get an idea of what's out there.
+
+## Don't improvise, be intentional. 
+
+Any of the design methods below can give *structure* to the time spent on your project. Besides demonstrating the ability to make a plan and stay organized, "design thinking" or related methods create structure for creative activity. 
+
+In addition to research and methods for investigating a problem or subject, design methods use structured stages to develop an idea. You should not just tinker and deal with problems as they arise, you should work in low-fidelity drafts /(e.g. sketches\) to envision ideas and gradually bring them into focus. Move on to medium and high-fidelity prototypes as time allows, but focus on iteration and intention — the purpose of any given activity within the larger context of the project. 
+
+These methods can justify your work in the eyes of stakeholders and public audiences and help prove the value of your work.
 
 ## Web resources
 
