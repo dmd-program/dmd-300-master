@@ -13,6 +13,7 @@
     * [Weekly activity reports](project-1/weekly-activity-reports.md)
     * [Phase 1: Gather and organize](project-1/phase-1-gather-and-organize.md)
     * [Phase 2: Develop a design sprint](project-1/phase-2-develop-a-design-sprint.md)
+    * [Phase 2: Blog Posts](project-1/phase-2-blog.md)
     * [Phase 3: Pitch](project-1/phase-3-pitch.md)
     * [Phase 4: Sprint!](project-1/phase-4-design-sprint.md)
     * [Phase 5: Document](project-1/phase-5.md)

@@ -8,9 +8,7 @@
 
 ## Sprint Updates \(Group Blog Posts\)
 
-In addition to your individual Weekly Reports, each group must post a blog post to a public blog.
-
-Each Sprint Update must be **at least 500 words long** and **include images or video media**. 
+Continue to post a group blog post to chronicle your work.
 
 ## Resources
 
