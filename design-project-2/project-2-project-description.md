@@ -2,165 +2,117 @@
 
 ## Description
 
-For this project, you will produce a digital design work that critically engages with the project's theme. You will also develop a design concept, production process, and a well-articulated work statement to explains your work to a wide audience. This is an opportunity to work on a project over a longer period and focus your creative interests in anticipation of the capstone course \(DMD-400\).
+For this project, you will produce digital design work that critically engages with the theme below. You will also develop a design concept, production process, and a well-articulated work statement to explains your work to a general audience. This is an opportunity to work on a project over a longer period and focus your creative interests in anticipation of the capstone course \(DMD-400\).
 
 ---
 
-## Project Topic: A.I.
+## Project Topic: Automation & Authenticity
 
-Generative artificial intelligence tools are evolving at [exponential rates](https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/) and offer new possibilities to artists and designers, while simultaneously [threatening](https://www.reddit.com/r/blender/comments/121lhfq/i_lost_everything_that_made_me_love_my_job/) entire creative fields with the possibility of automation. Automation could mean the end of certain careers, or it could mean significant increases in productivity, or totally new creative uses that were never possible before! 
+Much like the 19th century transformed manual labor through automation, the emergence of Generative A.I. in this century means that cognitive and maybe even creative work can be automated. What are the implications and precedents for this revolution, and what does it mean for creativity? 
 
-If you're not familiar with generative AI tools, explore the links and examples further down this page before completing the reading and videos below.
+Artists and designers have always delegated certain tasks to assistants or machines, and as the capabilities of A.I. continue to evolve, it may become crucial to distinguish work that is useful to automate and situations where time, [friction](https://www.nytimes.com/2026/07/02/magazine/frictionless-productivity-marketing-tech.html), and hard work are desirable.
 
-## Required Reading/Watching
+When human authorship is uncertain, how should we approach the provenance and documentation of creative work? When is an idea or a creation uniquely yours and how will other people know? What are the aesthetic implications of these debates, and how might analog techniques be used to enrich or confuse digital media? Even without A.I., the possibilities for digital art and design are expansive — how can you chart a path through the burbling ecosystem of the internet and what guides your decisions during the production of a new work? 
 
-You will be asked to respond to these in an upcoming blog post. 
+For this project, you should study the provided materials below and develop a project in your area of interest that explores these provocations.
 
-1️⃣ [Creative Dialogue](https://youtube.com/playlist?list=PLj598ZXODDO_6zEf_n-vicul4-SjQnL-W&feature=shared) series by Runway \(2023–2024\)
+## Assigned Readings
 
-- Part 1: Claire Evans & Stephan Marche \(6min\)
-- Part 2: Anna Ridler & Lex Fefegha \(6min\)
-- Part 3: Golan Levin & Claire Hentschker \(6min\)
+### [The End of Analog by Elizabeth Goodspeed (It’s Nice That, 2026).](https://www.itsnicethat.com/articles/elizabeth-goodspeed-on-analogue-creative-industry-290126)
 
-These optimistic videos were produced by the AI video company [Runway](https://runwayml.com/), and include some cool examples of generative image and video production. Each video features a great conversation between two artists who have worked with AI and other forms of generative technology, offering some inspiring ideas on the creative process and the role of automation. 
+This article critiques the [fetishization](https://en.wikipedia.org/wiki/Fetishism) of analog effects in graphic design and media: the unique textures, glitches, and artifacts intrinsic to legacy media, and their supposed power in an age of digital superficiality. 
 
-2️⃣ [Why A.I. isn't going to make art](https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art) by Ted Chiang. \(New Yorker, 2024\)
+#### Key Quotes:
 
-[Alternative PDF access](/assets/Chiang-AI-NewYorker.pdf)\(right-click and save as\)
+> “AI and other digital tools have made perfection cheap, fast, and easy, so imperfection now signals authenticity. But if analogue only matters as a foil to the digital, why are analogue aesthetics being embraced without analogue tools? “
 
-This is a more skeptical take on AI art from a renowned sci-fi author. Chiang compares it to historical technologies like photography and drills into the ideas of intention, averages, and authorship. 
+> “Designers are left performing a form of strategic mimicry, where their work has to convincingly perform the idea of analogue in order to benefit from the higher value we’ve projected onto analogue work.”
+
+> “A idiosyncratic, un-vibe-coded website is perhaps more meaningfully analogue than a typeface designed to simulate handwriting”
+
+### [99% Invisible Episode 552: Blood in the Machine (Sep 12, 2023)](https://99percentinvisible.org/episode/552-blood-in-the-machine/)
+
+This episode of the inimitable design podcast focuses on the history and legacy of the Luddites: the 19th century activists who protested the industrialization of textile production in England. It’s a great story, which might surprise you if you’re only familiar with the current usage of the term. But stick around for the connection to A.I. and the struggles of today’s creative workers. (Available on [Spotify](https://open.spotify.com/episode/2eGFtyP4QmN0bNmXMRJBrq?si=ksqj8hqHRKaPpbrcISfQ1g), major podcast platforms, or as a written [transcript](https://99percentinvisible.org/episode/552-blood-in-the-machine/)).
+
+#### Key Quotes
+
+> “When the Luddites lost, on the one hand, [factory] work became ascendant, and on the other hand, it became taboo to question how technology was used and how it was used in your workplace—how it was used against you, if it was going to be used against you. Technology became synonymous with progress”
+
+> “And that’s exactly what was happening 200 years ago. You know, they couldn’t get rid of the person altogether, but they could make sort of a shoddy substitute. “
 
 
+
+## More Inspiration
+
+**Human/Machine Collaboration**
+
+- [Sougwen Chung](https://docubase.mit.edu/project/drawing-operations/) built a robot arm that copies her painting in real time.
+- [Harold Cohen](https://computerhistory.org/blog/harold-cohen-and-aaron-a-40-year-collaboration/) used 1970s computers to generate images and then painted them by hand.
+- [Casey Reas](https://whitney.org/exhibitions/software-structures) used algorithms to generate abstract pictures according to specific rules, creating a digital update to Sol LeWitt’s wall drawings.
+- [MIT Media Lab](https://www.creativeapplications.net/project/mit-media-lab-identity-processing/) used a Processing algorithm to produce a constantly changing logo.
+
+**Simulating Analog Media**
+
+- [Spider-man: Across the Spiderverse](https://www.foundry.com/insights/film-tv/across-the-spider-verse-nuke-mari-katana) developed custom workflows to integrate print media and illustration marks into the film.
+- [S](https://futureofstorytelling.org/case-study/s/) by Doug Dorst and J.J. Abrams is a multimedia novel that augments the story with margin notes and ephemera from fictional readers.
+
+**Authentic Analog Techniques**
+
+- [Sriracha Font](https://www.fastcompany.com/91237700/sriracha-display-font) by Andrey Azizov, created by squirting hot sauce
+- [Emma Bers](https://www.itsnicethat.com/articles/emma-bers-graphic-design-200422) photographs playdough shapes and lettering to incorporate into poster designs.
+- [Cuphead](https://www.gamesradar.com/the-making-of-cuphead/) uses hand-drawn artwork to animate a unique side scroller video game.
+- [Aardman](https://www.itsnicethat.com/news/gavin-strange-aardman-rebrand-graphic-design-170122), the studio behind Wallace & Grommit, incorporated thumbprints as a graphic motif into their brand design.
+- [A portable scanner](https://www.youtube.com/shorts/VPdKbRqpOLQ) (or regular one) can capture unique textures for use in digital media.
+- [Thomas Demand](https://thomasdemand.net/selected-work) builds elaborate sets out of paper and photographs them as if they are real, but uncanny, environments. Explore his site for great process documentation! 
+
+**Questioning Authenticity**
+
+- [Space Program: Mars](https://www.youtube.com/watch?v=ftXf6xB5XjM) \(video\) by Tom Sachs was a theatrical recreation of a space mission, using obsessively hand-made objects and costumes. His whole body of work explores the fetishization of the handmade, camp, and intersections of art with popular culture.
+- [Which face is real?](https://whichfaceisreal.com/) challenges you to identify A.I. photos. through a simple game.
+- [Papers Please](https://www.ign.com/articles/2013/08/12/papers-please-review) simulates a realistic bureaucracy where you have to identify forged documents as an immigration official.
+- [SocialBuddy](https://socialbuddy.us/) is a website and service to let people hire fake friends for events; check out other absurd tech projects by [Danielle Baskin](https://daniellebaskin.com/), the creator.
+- [Content Credentials](https://c2pa.org/) is an open source method of documenting the origin and history of digital media through a visual labeling system.
+- [Eve Andrée Laramée](https://sculpturemagazine.art/questioning-authority-a-conversation-with-eve-andree-laramee/) exhibited the designs, art, and personal belongings of an invented Soviet scientist without revealing it was fiction.
+- [Christina di Middel](https://lademiddel.com/works/the-afronauts/) used costumes and photography to document a fictional Zambian space agency from the 1960s. 
+
+**Resisting Big Tech**
+
+- [Simon Weckert](https://simonweckert.com/googlemapshacks.html) disrupted traffic in Google Maps by hauling 99 smartphones around in a wagon.
+- [CV Dazzle](https://adam.harvey.studio/cvdazzle/) uses face paint and adornments to confuse facial recognition software.
+- [Glaze and Nightshade](https://glaze.cs.uchicago.edu/aboutus.html) are ways of encoding images with data that confuses or disrupts LLM models that might seek to use the images as training data.
 
 ## Project Instructions
 
-Use something generated by AI in your project. 
+Consider the area of digital media and design that you want to work in, and that you might focus on in the DMD Capstone class. Your project should demonstrate an intentional design process, that uses phased production to incrementally develop an idea to fruition. (E.g. discover, define, develop, deliver.)
 
-This could take the form of text, images, videos, music, or other media **assets** that you insert into a creative project. 
+The project should relate to the themes of automation and authenticity in some way, such as, but not limited to:
 
-Or you could us AI tools as part of your **process**: to brainstorm ideas, discover visual inspiration, layouts, narratives, etc. For example, you could generate some AI poster designs, and then create higher quality posters yourself using colors and layout ideas from the AI-generated images. You could generate a list of possible design solutions to a UX problem, or a short story to illustrate with original comic artwork. 
+- Hybrid analog/digital workflows
+- Simulation
+- Cultural appropriation or performative craft 
+- Generative A.I.
+- Automation in project workflows
+- Invented worlds or narratives that sit at the boundaries of fact/fiction.
+- Forged documents or ephemera
 
-Beyond process or materials, what should your project be ***about?*** That’s up to you, but you could consider the topics of artificial intelligence, automation, labor, robots, consciousness, human-ness, or other ideas related to the process we will use. Often when the concept of your work aligns with the form, sparks happen and everything becomes stronger. 
+### Approached to Ideation
 
-These topics are not required; you can choose any subject for your project and simply use AI tools to generate something.
+You may find these suggestions helpful if you are in search of a project idea:
 
-**You should still be the primary author of the work** and spend appropriate time on the project every week. If AI generates _everything_, then you will need to justify what value you added as the human director. \(This is a pressing question for many industries right now!\) 
+- **Directed Approach (top-down)**
+    - Project begins with a concept, narrative idea, or needed solution to a problem.
+    - Theory → Hypothesis  (”how might we…”) → Observation → Confirmation
+    - Define a vision for the end product and gradually bring it into focus through multiple drafts.
+- **Emerging Approach (bottom-up)**
+    - Project begins with a process or method
+    - Observations → Pattern → Hypothesis → Theory
+    - Just start making stuff without a specific outcome in mind, and focus on what’s interesting to synthesize a cohesive result. Do give yourself a constraint, such as a particular technique or process to explore.
 
-## Resources
+### Incremental Design
 
-🗓️ *As of March 2025 \(New tools or updates may be available\)*
+Both approaches rely on a progression from low to medium to high fidelity — a core technique in creative work. 
 
-Any text, images, or media you put into these tools may be used to train and improve AI programs. For that reason do not share overly private information or media; if you have concerns, contact your instructor. 
-
-### Text
-
-**Premium Choice \(tie\):** 
-
-- [Claude](https://claude.ai/): Free or monthly fee for more usage and smarter responses. Does not use input data for training, and is often described as more creative than GPT but is very comparable. Can generate code "artifacts" \(websites or apps\) in the chat.
-- [ChatGPT](https://openai.com/blog/chatgpt/): Free or monthly fee for more usage and smarter responses. Users must opt-out of having their data used for training. Can browse the web, generate images, and connect with many third-party apps.
-
-**Other Recommendations:**
-
-- [Gemini](https://gemini.google.com/app): Google's AI chatbot can run code and "see" images to analyze them.
-- [Google Docs](https://support.google.com/docs/answer/13951448?hl=en): You can generate and rewrite text directly in Google Docs.
-- [Lex](https://lex.page/): An AI-assisted text editor, if you prefer that to a chat interface. Write a document and let the AI continue your ideas, generate text, or develop notes into full text.
-
-**Example propmts**:
-
-- "How might a mobile app help library visitors engage with books in a new way?"
-- "Write the copy for a landing page about an eco-conscious clothing company. Include section headings and use fun, pithy language that would appeal to teeangers."
-- "I'm developing a fantasy video game, list some potential names for a magical island inhabited by ghosts, using elements from ancient languages."
-- "Who are some artists working with animation and site-specific projection?"
-- "Help me write a comic about a conversation between a robot and a butterfly. Use script formatting, and include a visual description of each frame."
-
-Remember that you can follow-up your prompts with more specifics to "steer" the response in the direction you want. You might have to help the chatbot along a few times to produce the kind of results you're looking for. 
-
-In the discovery phase, you can also tell a Chatbot to ask *you* questions to provoke introspection, as Geoffrey Litt demonstrates in his blog post, [ChatGPT as Muse, not Oracle](https://www.geoffreylitt.com/2023/02/26/llm-as-muse-not-oracle). 
-
-
-### Images
-
-**Premium Choice**: [Midjourney](https://www.midjourney.com/): A fantastic tool that is worth a month of subscription to try it out. You can generate images in Discord or through their website. Follow their [quick start guide](https://docs.midjourney.com/docs/quick-start) and read about the many [commands](https://docs.midjourney.com/docs/command-list) and [parameters](https://docs.midjourney.com/docs/parameter-list) available to customize your results. 
-
-
-**Free Recommendations:**
-
-- [Bing Image Creator](https://www.bing.com/images/create): Uses DALL-E model, and is pretty great and easy to use. 
-- [Adobe Firefly](https://firefly.adobe.com/): Notable for the fact that its AI model was trained exclusively on images Adobe owns \(through Adobe Stock\), so it is not exploiting artists by copying their style, if that's a concern for you. 
-- [GetImg.Ai](https://getimg.ai/home): A variety of image creation tools, including the 2024 Flux model. 
-- [Visual Electric](https://visualelectric.com/): A Figma-like interface to let you generate lots of images and arrange them together, remix them, and define styles. Free account gets 40 images per day.
-- [Playground](https://playgroundai.com): A powerful GUI for generating images with Stable Diffussion; 1000 free images and licensed for commercial use. 
-
-
-**Example Prompts**
-- "A photograph of a man lounging under a tree on a summer afternoon, golden hour, cinematic bokeh, sepia colors."
-- "A minimalist cartoon illustration of watermelon hugging a tomato, vibrant pop-art colors, radiating lines of energy." 
-
-Use very descriptive language, references to specific art styles, camera terms, or art media. You can alter the prompt if the results aren't to your liking, and remember that Midjourney has very specific [parameters](https://docs.midjourney.com/docs/parameter-list) to help guide the resulting images. 
-
-Most of these tools will generate 4 images at once, and you can pick your favorite one to scale up to a higher resolution. 
-
-👉 For more examples of prompts and how generated images can be used in visual design, [check out this blog post ](https://benjaminandrew.net/posts/2024/ai-assets-for-designers/)by DMD faculty Benjamin Andrew. 
-
-**Other Image Tools:**
-
-- [DALL-E 3](https://openai.com/index/dall-e-3/): Owned by OpenAi, who makes Chat-GPT, this tool offers a limited number of free images before you have to pay for them.
-- [Artbreeder](https://www.artbreeder.com/): Combine multiple input images and other visual remix tools.
-- [Vizcom](https://www.vizcom.ai/): Generate realistic imagery through a combination of sketching \(!\) and text prompts. Popular with industrial and product design. Looks 3D but I think it just outputs images. 
-- [Hugging Face](https://huggingface.co/spaces): A vast library of user-created tools built on popular machine-learning systems, including some visual interfaces for the open source Stable Diffusion.
-- [Spline Style Transfer](https://spline.design/ai-style-transfer): Spline is a cool web-based 3D modeling app, and while they're still working on a true "text-to-3D" model, you can use text prompts to generate images based on your 3D models, trying out new color or aesthetic ideas in an instant. 
-- [Icons8 Upscaler](https://icons8.com/upscaler): Most generative image tools create fairly small images, so this AI tool can be used to scale them up them to larger sizes.
-
-**Advanced Use of Stable Diffusion:** 
-
-As an open-source model, you can do an awful lot with [Stable Diffusion](https://stablediffusionweb.com/) if you're comfortable with some coding, including integrating it with other applications.
-
-- [Overview and tips on running SD locally](https://www.jonstokes.com/p/stable-diffusion-20-and-21-an-overview)
-- [Beginners guide to using Stable Diffusion on Google Colab](https://bytexd.com/get-started-with-stable-diffusion-google-colab-for-ai-generated-art/)
-- [Using your own training images with Stable Diffusion and DreamBooth](https://bytexd.com/how-to-use-dreambooth-to-fine-tune-stable-diffusion-colab/) (to generate images similar to your own input images)
-
-### Video & Sound
-
-**Premium Choice:** [Runway](https://runwayml.com/ai-magic-tools/): A host of tools, including many for transforming video clips: remove background, enhance audio, remove objects, add subtitles, text-to-color-grade, text-to-3D, bokeh simulation, and more. Now with "text-to-video" generation and the ability to add brief motion to still images! \(Limited use with a free account.\)
-
-**More:**
-
-- [EBSyth](https://ebsynth.com/): Generate video and animations based on an input video + an input image. See FAQ page for tutorials. 
-- [Mubert](https://mubert.com/): Generate instrumental music tracks online or using a plugin for Premiere and After Effects. 
-- [Pollinations](https://replicate.com/pollinations): A collection of experimental AI tools with a free trial and then paid results; includes text-to-music and video generation, tools for animating still images, and more.
-- [ElevenLabs](https://beta.elevenlabs.io/): Generate realistic speech form text, including the ability to upload recordings to use as a basis for the synthetic voice.
-
-
-### Pro Design Software
-
-- Figma 
-    - [Official AI tools](https://www.figma.com/ai/) — Generate stock assets, ideate in FigJam, create layouts, and more. 
-    - [Magician plugin](https://www.figma.com/community/plugin/1151890004010191690): Generate icons, text copy, and images from text prompts.
-    - [Ando plugin](https://www.figma.com/community/plugin/1145446664512862540): Generate designs and imagery from vector shapes, layouts, and text prompts.
-- Adobe
-    - Photoshop's [Generative Fill](https://www.adobe.com/products/photoshop/generative-fill.html): Official Adobe tool for generating and extending images in Photoshop, based on text prompts. 
-    - Illustrator's [text-to-vector generation](https://www.adobe.com/products/illustrator/text-to-vector-graphic.html).
-    - Premiere's [auto-transcription and text-based editing tools](https://www.adobe.com/products/premiere/ai-video-editing.html), and upcoming generative video tools. 
-
-## Apps and UX
-
-With generative AI you can build a real working app with limited or no coding experience. For ideas, listen to the last section of [this podcast episode](https://www.nytimes.com/2025/02/21/podcasts/hardfork-grok-robinhood.html) or [this newsletter](https://www.oneusefulthing.org/p/a-new-generation-of-ais-claude-37).  
-
-- [Relume](https://www.relume.io/): Input a text prompt and generate sitemaps, wireframes, and style guides.
-- Text-to-app tools: generate sites or web apps from text prompts! 
-  - [Lovable](https://lovable.dev/)
-  - [Replit](https://replit.com/ai)
-  - [Bolt](https://bolt.new/)
-- IDEs \(will require at least some knowledge of coding compared to above\)
-  - [Cursor](https://www.cursor.com/): IDE with built-in AI assistant to let you talk through your work and help you code. 
-  - [VS Code with CoPilot](https://code.visualstudio.com/docs/copilot/overview): Enable AI code generation within the popular VS Code app. 
-- Chatbots: Claude, ChatGPT, and other chatbots listed above can help you create software or websites too. You'll just have to copy/paste the generated code into local files to run it. 
-
-### Example Prompts:
-
-- "Here's the HTML for my website. Write some Javascript that will toggle the visibility of the `<article>` when users press the `<button>`
-- "I want to make an app that can generate cookie recipes based on user inputs from a range-slider and text input. What tools might I use to do this and how much do they cost?"
-- "Why isn't this code working? It' supposed to..."
+Any project should begin with loose ideas, sketches, and inspiration, and gradually come into focus as you refine and iterate the work through conversations with your class.
 
 ---
 
@@ -170,8 +122,9 @@ With generative AI you can build a real working app with limited or no coding ex
 2. [**Concept pitch**](/design-project-2/project-2-concept-pitch.md) \(Canvas, production blog\)
 3. [**Production Reports**](/design-project-2/project-2-production-reports.md) \(Production blog\)
 4. [**Work statement**](/design-project-2/project-2-work-statement.md) that uses design language \(Canvas\)
-5. [**Project files:**](/design-project-2/project-2-files.md) \(Canvas\)
-6. [**Project documentation**](/design-project-2/project-2-documentation.md) \(Canvas, production blog\)
+5. [**Provenance Document**:](/design-project-2/provenance-document.md) A “bibliography” list of all media assets and content used in production of the work, including links to found assets, prompts for any generated content, and evidence of human authorship for work you created yourself.
+6. [**Project files:**](/design-project-2/project-2-files.md) \(Canvas\)
+7. [**Project documentation**](/design-project-2/project-2-documentation.md) \(Canvas, production blog\)
 
 ---
 
@@ -202,8 +155,9 @@ With generative AI you can build a real working app with limited or no coding ex
 * **Week 15**
   * **Final Submissions:**
     1. Project Files
-    2. Final Work Statement
-    3. Project Documentation
+    2. Provenance Document
+    3. Final Work Statement
+    4. Project Documentation
 
 ---
 
