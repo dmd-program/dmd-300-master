@@ -10,9 +10,9 @@ For this project, you will produce digital design work that critically engages w
 
 Much like the 19th century transformed manual labor through automation, the emergence of Generative A.I. in this century means that cognitive and maybe even creative work can be automated. What are the implications and precedents for this revolution, and what does it mean for creativity? 
 
-Artists and designers have always delegated certain tasks to assistants or machines, and as the capabilities of A.I. continue to evolve, it may become crucial to distinguish work that is useful to automate and situations where time, friction, and hard work are desirable.
+Artists and designers have always delegated certain tasks to assistants or machines, and as the capabilities of A.I. continue to evolve, it may become crucial to distinguish work that is useful to automate and situations where time, [friction](https://www.nytimes.com/2026/07/02/magazine/frictionless-productivity-marketing-tech.html), and hard work are desirable.
 
-When human authorship is uncertain, how should we approach the provenance and documentation of creative work? When is an idea or a creation uniquely yours and how will other people know? What are the aesthetic implications of these debates, and how might analog techniques be used to confirm or simulate reality? 
+When human authorship is uncertain, how should we approach the provenance and documentation of creative work? When is an idea or a creation uniquely yours and how will other people know? What are the aesthetic implications of these debates, and how might analog techniques be used to enrich or confuse digital media? Even without A.I., the possibilities for digital art and design are expansive — how can you chart a path through the burbling ecosystem of the internet and what guides your decisions during the production of a new work? 
 
 For this project, you should study the provided materials below and develop a project in your area of interest that explores these provocations.
 
@@ -20,7 +20,7 @@ For this project, you should study the provided materials below and develop a pr
 
 ### [The End of Analog by Elizabeth Goodspeed (It’s Nice That, 2026).](https://www.itsnicethat.com/articles/elizabeth-goodspeed-on-analogue-creative-industry-290126)
 
-This article critiques the fetishization of analog effects in graphic design and media: the unique textures, glitches, and artifacts intrinsic to legacy media, and their supposed power in an age of digital superficiality. 
+This article critiques the [fetishization](https://en.wikipedia.org/wiki/Fetishism) of analog effects in graphic design and media: the unique textures, glitches, and artifacts intrinsic to legacy media, and their supposed power in an age of digital superficiality. 
 
 #### Key Quotes:
 
@@ -56,25 +56,29 @@ This episode of the inimitable design podcast focuses on the history and legacy 
 - [Spider-man: Across the Spiderverse](https://www.foundry.com/insights/film-tv/across-the-spider-verse-nuke-mari-katana) developed custom workflows to integrate print media and illustration marks into the film.
 - [S](https://futureofstorytelling.org/case-study/s/) by Doug Dorst and J.J. Abrams is a multimedia novel that augments the story with margin notes and ephemera from fictional readers.
 
-**Analog Techniques**
+**Authentic Analog Techniques**
 
 - [Sriracha Font](https://www.fastcompany.com/91237700/sriracha-display-font) by Andrey Azizov, created by squirting hot sauce
 - [Emma Bers](https://www.itsnicethat.com/articles/emma-bers-graphic-design-200422) photographs playdough shapes and lettering to incorporate into poster designs.
 - [Cuphead](https://www.gamesradar.com/the-making-of-cuphead/) uses hand-drawn artwork to animate a unique side scroller video game.
 - [Aardman](https://www.itsnicethat.com/news/gavin-strange-aardman-rebrand-graphic-design-170122), the studio behind Wallace & Grommit, incorporated thumbprints as a graphic motif into their brand design.
 - [A portable scanner](https://www.youtube.com/shorts/VPdKbRqpOLQ) (or regular one) can capture unique textures for use in digital media.
+- [Thomas Demand](https://thomasdemand.net/selected-work) builds elaborate sets out of paper and photographs them as if they are real, but uncanny, environments. Explore his site for great process documentation! 
 
 **Questioning Authenticity**
 
+- [Space Program: Mars](https://www.youtube.com/watch?v=ftXf6xB5XjM) \(video\) by Tom Sachs was a theatrical recreation of a space mission, using obsessively hand-made objects and costumes. His whole body of work explores the fetishization of the handmade, camp, and intersections of art with popular culture.
 - [Which face is real?](https://whichfaceisreal.com/) challenges you to identify A.I. photos. through a simple game.
 - [Papers Please](https://www.ign.com/articles/2013/08/12/papers-please-review) simulates a realistic bureaucracy where you have to identify forged documents as an immigration official.
+- [SocialBuddy](https://socialbuddy.us/) is a website and service to let people hire fake friends for events; check out other absurd tech projects by [Danielle Baskin](https://daniellebaskin.com/), the creator.
 - [Content Credentials](https://c2pa.org/) is an open source method of documenting the origin and history of digital media through a visual labeling system.
 - [Eve Andrée Laramée](https://sculpturemagazine.art/questioning-authority-a-conversation-with-eve-andree-laramee/) exhibited the designs, art, and personal belongings of an invented Soviet scientist without revealing it was fiction.
+- [Christina di Middel](https://lademiddel.com/works/the-afronauts/) used costumes and photography to document a fictional Zambian space agency from the 1960s. 
 
 **Resisting Big Tech**
 
 - [Simon Weckert](https://simonweckert.com/googlemapshacks.html) disrupted traffic in Google Maps by hauling 99 smartphones around in a wagon.
-- [CV Dazzle](https://adam.harvey.studio/cvdazzle/) uses facepaint and adornments to confuse facial recognition software.
+- [CV Dazzle](https://adam.harvey.studio/cvdazzle/) uses face paint and adornments to confuse facial recognition software.
 - [Glaze and Nightshade](https://glaze.cs.uchicago.edu/aboutus.html) are ways of encoding images with data that confuses or disrupts LLM models that might seek to use the images as training data.
 
 ## Project Instructions
